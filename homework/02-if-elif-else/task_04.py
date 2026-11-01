@@ -51,3 +51,13 @@
 #     Опоздание на 3 ч
 
 # Решение
+start = int(input("Начало интервала, ч: "))
+end = int(input("Конец интервала, ч: "))
+complete = int(input("Курьер приехал, ч: "))
+
+if complete < start:
+    print("Раньше интервала")
+elif complete <= end:
+    print("Вовремя")
+else:
+    print(f"Опоздание на {complete - end} ч")

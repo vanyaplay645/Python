@@ -51,3 +51,18 @@
 #     Штраф: 5000 руб.
 
 # Решение
+normal_speed = int(input("Разрешённая скорость, км/ч: "))
+real_speed = int(input("Фактическая скорость, км/ч: "))
+
+difference = real_speed - normal_speed
+
+if difference <= 20:
+    print("Штраф: 0 руб.")
+elif 21 <= difference <= 40:
+    print("Штраф: 750 руб.")
+elif 41 <= difference <= 60:
+    print("Штраф: 1500 руб.")
+elif 61 <= difference <= 80:
+    print("Штраф: 2500 руб.")
+else:
+    print("Штраф: 5000 руб.")

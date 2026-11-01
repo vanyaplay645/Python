@@ -43,3 +43,13 @@
 #     К оплате: 170 руб.
 
 # Решение
+subscribe = str(input("Подписка есть (да/нет): "))
+length = int(input("Длительность поездки, мин: "))
+
+if subscribe == "да":
+    if length <= 30:
+        print("Поездка входит в подписку")
+    else:
+        print(f"К оплате: {(length - 30) * 5}")
+else:
+    print(f"К оплате: {50 + length * 8}")

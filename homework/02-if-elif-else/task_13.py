@@ -47,3 +47,14 @@
 #     Отпуск согласован
 
 # Решение
+worked_months = int(input("Отработано месяцев: "))
+vacation_days = int(input("Дней отпуска: "))
+
+if worked_months >= 6:
+    print(f"Доступно дней: {worked_months * 28 // 12}")
+    if vacation_days == (worked_months * 28 // 12):
+        print("Отпуск согласован")
+    else:
+        print(f"Не хватает дней: {vacation_days - (worked_months * 28 // 12) }")
+else:
+    print("Отпуск пока недоступен")

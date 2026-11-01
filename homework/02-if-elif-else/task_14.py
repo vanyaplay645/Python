@@ -60,3 +60,19 @@
 #     Ошибка ввода
 
 # Решение
+passed_in_deadline = str(input("Сдана в срок (да/нет): "))
+score = int(input("Баллы: "))
+
+if passed_in_deadline == "да":
+    if 9 <= score <= 10:
+        print("Оценка: 5")
+    elif 7 <= score <= 8:
+        print("Оценка: 4")
+    elif 5 <= score <= 6:
+        print("Оценка: 3")
+    elif score < 5:
+        print("Работа не зачтена")
+    else:
+        print("Ошибка ввода")
+else:
+    print("Работа не зачтена")

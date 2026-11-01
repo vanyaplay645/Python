@@ -34,3 +34,11 @@
 #     Снизьте давление
 
 # Решение
+pressure = float(input("Давление, бар: "))
+
+if pressure < 2.2:
+    print("Подкачайте шины")
+elif pressure > 2.5:
+    print("Снизьте давление")
+else:
+    print("Давление в норме")

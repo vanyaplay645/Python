@@ -43,3 +43,14 @@
 #     Кешбэк: 0.00 руб.
 
 # Решение
+category = str(input("Категория: "))
+purchase = float(input("Сумма покупки, руб.: "))
+
+if category == "азс":
+    print(f"Кешбэк: {purchase * 0.05:.2f} руб.")
+elif category == "аптека":
+    print(f"Кешбэк: {purchase * 0.03:.2f} руб.")
+elif category == "супермаркет":
+    print(f"Кешбэк: {purchase * 0.01:.2f} руб.")
+else:
+    print("Кешбэк: 0.00 руб.")
