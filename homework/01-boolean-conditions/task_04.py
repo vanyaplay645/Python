@@ -44,3 +44,8 @@
 #     Позвонить покупателю: False
 
 # Решение
+bought = str(input("Заказ оплачен (да/нет): "))
+existance = str(input("Товар есть (да/нет): "))
+adress = str(input("Адрес указан (да/нет): "))
+
+print(f"Можно отправлять: {(bought and existance and adress) == "да"}\nПозвонить покупателю: {adress == "нет" and bought == "да"}")

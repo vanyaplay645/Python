@@ -49,3 +49,11 @@
 #     Допущен: False
 
 # Решение
+visiting = int(input("Посещаемость, %: "))
+lab_passed = int(input("Сдано лабораторных: "))
+debt = int(input("Долг по оплате, руб.: "))
+
+print(f"Посещаемость: {visiting >= 75}")
+print(f"Лабораторные: {lab_passed >= 8}")
+print(f"Нет долга: {debt == 0}")
+print(f"Допущен: {visiting >= 75 and lab_passed >= 8 and debt == 0}")

@@ -41,3 +41,8 @@
 #     True
 
 # Решение
+
+price_1 = int(input("Цена первого товара, руб.: "))
+price_2 = int(input("Цена второго товара, руб.: "))
+
+print((price_1 > 1000 or price_2 > 1000) and not ((price_1 > 1000 and price_2 > 1000)))

@@ -39,3 +39,9 @@
 #     False
 
 # Решение
+
+remain = int(input("Остаток на складе, шт.: "))
+price = int(input("Цена товара, руб.: "))
+balance = int(input("Деньги у покупателя, руб.: "))
+
+print(remain > 0)

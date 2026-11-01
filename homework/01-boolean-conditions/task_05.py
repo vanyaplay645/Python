@@ -31,3 +31,9 @@
 #     Сессия закрыта: False
 
 # Решение
+score_1 = int(input("Балл за первый экзамен: "))
+score_2 = int(input("Балл за второй экзамен: "))
+score_3 = int(input("Балл за третий экзамен: "))
+
+print(f"Сдано экзаменов: {int(score_1 >= 40) + int(score_2 >= 40) + int(score_3 >= 40)}")
+print(f"Сессия закрыта: {(int(score_1 >= 40) + int(score_2 >= 40) + int(score_3 >= 40)) == 3}")

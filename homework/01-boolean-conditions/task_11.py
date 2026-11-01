@@ -49,3 +49,8 @@
 #     False
 
 # Решение
+cashBox_1 = str(input("Касса 1 открыта (да/нет): "))
+cashBox_2 = str(input("Касса 2 открыта (да/нет): "))
+cashBox_3 = str(input("Касса 3 открыта (да/нет): "))
+
+print(int(cashBox_1 == "да") + int(cashBox_2 == "да") + int(cashBox_3 == "да") == 1)
