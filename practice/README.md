@@ -6,6 +6,7 @@
 | Папка | Работа | Глава |
 |---|---|---|
 | [`00-first-project`](00-first-project/README.md) | первый проект в VS Code | 0 |
+| [`01-for-in-range`](01-for-in-range/README.md) | решение задач | 3.3 |
 
 В папке работы лежат файлы `.py`, созданные на паре, и `README.md`: что сделано и как запустить.
 Образец — [`00-first-project`](00-first-project/README.md).
