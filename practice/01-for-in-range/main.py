@@ -1,4 +1,5 @@
 word = str(input("Введите слово: "))
 
-for  in range():
+for letter in range(len(word)):
     print(word)
+    letter+=1
