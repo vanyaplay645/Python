@@ -54,3 +54,9 @@
 #     -2 x 10 = -20
 
 # Решение
+num = int(input("Число: "))
+current_num = 0
+
+for i in range(10):
+    current_num +=1
+    print(f"{num} x {current_num} = {num * current_num}")

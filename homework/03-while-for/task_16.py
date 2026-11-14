@@ -34,3 +34,14 @@
 #     Не совершенное
 
 # Решение
+n = int(input("Натуральное число: "))
+total = 0
+divisor = 1
+
+while divisor < n:
+    if n % divisor == 0:
+        total += divisor
+    divisor += 1
+
+if total == n: print("Совершенное")
+else: print("Не совершенное")

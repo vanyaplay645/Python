@@ -47,3 +47,18 @@
 #     Среднее: 7.00
 
 # Решение
+
+n = int(input("Число показаний: "))
+sum = 0
+original_n = n
+min = 0
+
+while n > 0:
+    check = int(input("Показание, °C: "))
+    if n == original_n: min = check
+    elif check <= min: min = check
+    n -= 1
+    sum += check
+
+print(f"Минимум: {min}")
+print(f"Среднее: {sum / original_n:.2f}")

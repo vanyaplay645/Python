@@ -28,3 +28,13 @@
 #     Слов: 0
 
 # Решение
+phrase = str(input("Фраза: "))
+words = 0
+
+for symbol in (phrase):
+    if symbol == " ":
+        words += 1
+
+if len(phrase) > 0: words += 1
+
+print(f"Слов: {words}")

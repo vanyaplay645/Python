@@ -27,3 +27,11 @@
 #     Дороже порога: 6
 
 # Решение
+treshold = int(input("Порог цены, руб.: "))
+price_list = [120, 80, 450, 45, 990, 300]
+count = 0
+for price in price_list:
+    if price > treshold:
+        count +=1
+
+print(f"Дороже порога: {count}")

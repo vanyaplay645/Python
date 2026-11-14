@@ -48,3 +48,16 @@
 #     Попытки закончились
 
 # Решение
+num = 0
+tries = 0
+
+for i in range(5):
+    num = int(input("Ваша догадка: "))
+    tries +=1
+    if num > 37: 
+        (print("Меньше"))
+    elif num < 37: 
+        (print("Больше"))
+    else: 
+        print(f"Угадано с попытки {tries}")
+        break

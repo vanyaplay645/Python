@@ -35,3 +35,11 @@
 #     Доступ разрешён
 
 # Решение
+
+for i in range(3):
+    user_pass = int(input("PIN-код: "))
+    if user_pass == 4821:
+        print("Доступ разрешён")
+        break
+
+if user_pass != 4821: print("Карта заблокирована")

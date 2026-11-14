@@ -46,3 +46,14 @@
 #     Средний балл: 4.50
 
 # Решение
+goal = 0
+marks = 0
+
+while True:
+    mark = int(input("Оценка (0 — конец): "))
+    if mark == 0:
+        print(f"Средний балл: {goal / marks:.2f}")
+        break
+    else:
+        marks += 1
+        goal += mark

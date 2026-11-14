@@ -36,3 +36,10 @@
 #     Старт!
 
 # Решение
+
+n = int(input("Секунд до старта: "))
+
+for i in range (n):
+    print(n)
+    n = n - 1
+print("Старт!")

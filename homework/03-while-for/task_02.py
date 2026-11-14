@@ -35,3 +35,13 @@
 #     Всего шагов: 12000
 
 # Решение
+allsteps = 0
+
+while True:
+    steps = int(input("Шаги за день (0 — конец): "))
+    if steps == 0:
+        break
+    else:
+        allsteps += steps
+
+print(f"Всего шагов: {allsteps}")
