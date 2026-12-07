@@ -30,3 +30,11 @@
 #   Итого в 1 раз
 
 # Решение
+
+stages = int(input("Введите кол-во этапов: "))
+result = 1
+
+for stage in range(stages):
+    result *= int(input(f"Введите коэффицент роста этапа {stage + 1}: "))
+
+print(f"Итого в {result} раз")

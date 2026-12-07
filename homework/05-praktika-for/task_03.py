@@ -34,3 +34,12 @@
 #   Пятёрок: 0
 
 # Решение
+
+marks = int(input("Введите кол-во оценок: "))
+
+best = 0
+
+for mark in range(marks):
+    if int(input(f"Введите оценку {mark + 1}: ")) == 5: best += 1
+
+print(f"Пятёрок: {best}")
