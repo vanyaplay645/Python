@@ -32,3 +32,10 @@
 #   [10, 20, 30]
 
 # Решение
+
+start = int(input("Введите начало: "))
+end = int(input("Введите границу: "))
+step = int(input("Введите шаг: "))
+
+values_list = list(range(start, end, step))
+print(values_list)

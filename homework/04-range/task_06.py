@@ -29,3 +29,7 @@
 #   Отметок: 0
 
 # Решение
+
+meters = int(input("Введите метры: "))
+
+print(f"{list(range(500, meters + 1, 500))}\nОтметок: {len(list(range(500, meters + 1, 500)))}")

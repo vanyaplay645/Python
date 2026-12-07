@@ -31,3 +31,8 @@
 #   0
 
 # Решение
+
+n = int(input("Введите число: "))
+
+for i in range(n, -1, -3):
+    print(i)

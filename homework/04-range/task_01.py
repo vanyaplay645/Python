@@ -26,3 +26,10 @@
 #   
 
 # Решение
+
+n = int(input("Введите число: "))
+
+if n !=1:
+    print("Диапазон чисел от 2 до",n,": ")
+    for number in range(2, n + 1, 2):
+        print(number, sep = " ", end=" ")
