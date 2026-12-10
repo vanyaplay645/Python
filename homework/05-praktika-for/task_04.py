@@ -26,3 +26,8 @@
 #   
 
 # Решение
+
+word = str(input("Введите слово или текст: "))
+
+for i in (word):
+    print(i,i,sep="",end="")

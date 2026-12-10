@@ -35,3 +35,15 @@
 #   Холоднее всего: -10 (день 3)
 
 # Решение
+
+days = int(input("Введите кол-во дней: "))
+
+top_temp, top_day = 0, 0
+
+for day in range(days):
+    try_temp = int(input(f"Введите погоду в день {day + 1}: "))
+    if try_temp < top_temp:
+        top_temp = try_temp
+        top_day = day + 1
+
+print(f"Холоднее всего: {top_temp} (день {top_day})")

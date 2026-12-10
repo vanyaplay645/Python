@@ -33,3 +33,12 @@
 #   Сумма чётных: 0
 
 # Решение
+
+orders = int(input("Введите кол-во заказов: "))
+sum = 0
+
+for order in range(orders):
+    current_order_sum = int(input(f"Введите сумму заказа {order + 1}: "))
+    if current_order_sum % 2 == 0: sum += current_order_sum
+
+print(f"Сумма чётных: {sum}")

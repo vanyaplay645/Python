@@ -26,3 +26,11 @@
 #   Цифр больше 6: 5
 
 # Решение
+
+numbers = str(input("Введите код: "))
+more_than_six = 0
+
+for number in numbers:
+    if number in "789": more_than_six += 1
+
+print(f"Цифр больше 6: {more_than_six}")
