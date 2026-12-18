@@ -32,3 +32,10 @@
 #   [9, 7, 5, 3]
 
 # Решение
+
+earnings = [0, 0, 0, 0, 0, 0, 0]
+
+for i in range(7):
+    earnings[i] = int(input(f"Введите {i + 1} выручку: "))
+
+print(earnings[::2])

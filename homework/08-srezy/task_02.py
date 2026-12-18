@@ -30,3 +30,9 @@
 #   [1, 1]
 
 # Решение
+shows = [0, 0, 0, 0, 0, 0]
+
+for i in range(6):
+    shows[i] = int(input(f"Введите {i + 1} показание: "))
+
+print(shows[-2:])

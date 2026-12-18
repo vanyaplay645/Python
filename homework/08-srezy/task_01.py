@@ -30,3 +30,9 @@
 #   [7, 7, 7]
 
 # Решение
+orders = [0, 0, 0, 0, 0, 0]
+
+for i in range(6):
+    orders[i] = int(input(f"Введите {i + 1} заказ: "))
+
+print(orders[0:3])

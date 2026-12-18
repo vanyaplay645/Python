@@ -38,3 +38,14 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+
+marks = [0, 0, 0, 0, 0]
+summ = 0
+
+for i in range(5):
+    marks[i] = int(input(f"Введите {i + 1} оценку: "))
+
+for i in marks[1:-1]:
+    summ += i
+
+print(f"Итоговая оценка: {summ/3:.2f}")
