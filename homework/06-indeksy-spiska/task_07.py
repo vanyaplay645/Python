@@ -41,3 +41,11 @@
 #   Повторов подряд: 5
 
 # Решение
+
+numbers = [0, 0, 0, 0, 0, 0]
+repeats = 0
+
+for i in range(6):
+    numbers[i] = int(input(f"Введите запрос {i + 1}: "))
+    if i != 0 and numbers[i-1] == numbers[i]: repeats +=1
+print(f"Повторов подряд: {repeats}")

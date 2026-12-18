@@ -30,3 +30,14 @@
 #   Сумма: 3
 
 # Решение
+
+numbers = [0, 0, 0, 0, 0, 0]
+summ = 0
+
+for i in range(6):
+    numbers[i] = int(input(f"Введите {i + 1} число: "))
+
+for number in range(0, 6, 2):
+    summ += numbers[number]
+
+print(f"Сумма: {summ}")

@@ -41,3 +41,11 @@
 #   Дней роста: 0
 
 # Решение
+
+sell_list = [0, 0, 0, 0, 0, 0]
+growth_days = 0
+
+for i in range(6):
+    sell_list[i] = int(input(f"Введите продажу дня {i + 1}: "))
+    if i != 0 and sell_list[i-1] < sell_list[i]: growth_days +=1
+print(f"Дней роста: {growth_days}")

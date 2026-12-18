@@ -26,3 +26,9 @@
 #   [5, 5, 5, 5]
 
 # Решение
+marks = [0,0,0,0]
+
+for mark in range(4):
+    marks[mark] += int(input(f"Введите оценку {mark + 1}: ")) + 5
+
+print(marks)

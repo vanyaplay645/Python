@@ -32,3 +32,11 @@
 #   4) d
 
 # Решение
+
+product_list = [0, 0, 0, 0]
+
+for product in range(4):
+    product_list[product] = input(f"Введите название товара {product + 1}: ")
+
+for i, product in enumerate(product_list, start=1):
+    print(f"{i}) {product}")

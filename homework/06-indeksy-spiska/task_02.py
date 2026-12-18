@@ -32,3 +32,10 @@
 #   3: 5
 
 # Решение
+water_shows = [0, 0, 0, 0]
+
+for i in range(4):
+    water_shows[i] = int(input(f"Введите {i + 1} показание воды: "))
+
+for i, show in enumerate(water_shows):
+    print(f"{i}: {show}")

@@ -36,3 +36,10 @@
 #   7
 
 # Решение
+price_list = [0, 0, 0, 0, 0]
+
+for i in range(5):
+    price_list[i] = int(input(f"Введите {i + 1} цену: "))
+
+for i in range(len(price_list) - 1, -1, -1):
+    print(f"{price_list[i]}")
