@@ -34,3 +34,14 @@
 #   Заказы совпадают
 
 # Решение
+
+products_count = int(input("Введите кол-во позиций в обеих заказах: "))
+order1, order2 = [], []
+
+for product in range(products_count):
+    order1.append(input(f"Введите товар {product + 1} в заказе 1: "))
+
+for product in range(products_count):
+    order2.append(input(f"Введите товар {product + 1} в заказе 2: "))
+
+print("Заказы совпадают") if order1 == order2 else print("Заказы разные")

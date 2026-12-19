@@ -25,3 +25,13 @@
 #   [70]
 
 # Решение
+
+laps_count = int(input("Введите кол-во кругов: "))
+laps = []
+
+for lap in range(laps_count):
+    laps.append(int(input(f"Введите время круга {lap + 1}, с: ")))
+
+laps.reverse()
+
+print(laps)

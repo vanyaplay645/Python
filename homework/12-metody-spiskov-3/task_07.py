@@ -35,3 +35,16 @@
 #   a == b: False
 
 # Решение
+
+nums_count = int(input("Введите кол-во чисел: "))
+a = []
+
+for num in range(nums_count):
+    a.append(int(input(f"Введите число {num + 1}: ")))
+
+b = a.copy()
+c = a
+new = int(input("Введите дополнительное число: "))
+print(f"a == b: {a==b}\n", end="")
+a.append(new)
+print(f"a is b: {a is b}\na is c: {a is c}\na: {a}\nb: {b}\na == b: {a == b}")

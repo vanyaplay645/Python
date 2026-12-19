@@ -24,3 +24,13 @@
 #   []
 
 # Решение
+
+products_count = int(input("Введите кол-во товаров в покупке: "))
+products = []
+
+for product in range(products_count):
+    products.append(str(input(f"Введите название покупки {product + 1}: ")))
+
+del products[-1]
+
+print(products)

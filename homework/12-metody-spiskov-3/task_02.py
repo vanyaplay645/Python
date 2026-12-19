@@ -20,3 +20,7 @@
 #   Доступ закрыт
 
 # Решение
+
+users = ["admin", "olga", "ivan"]
+
+print ("Добро пожаловать") if str(input("Введите имя: ")) in users else print("Доступ закрыт")

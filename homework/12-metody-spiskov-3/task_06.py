@@ -43,3 +43,16 @@
 #   ['а', 'в']
 
 # Решение
+
+entries_count = int(input("Введите кол-во записей: "))
+entries = []
+
+for entry in range(entries_count):
+    entries.append(input(f"Введите запись {entry + 1}: "))
+
+start = int(input("Введите номер первой записи, с которой нужно удалить: ")) - 1    
+end = int(input("Введите номер последней записи, до которой нужно удалить: "))
+
+del entries[start:end]
+
+print(entries)
