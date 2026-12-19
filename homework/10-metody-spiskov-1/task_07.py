@@ -39,3 +39,14 @@
 #   Всего: 1
 
 # Решение
+products = []
+
+branch_1_products = int(input(f"Введите сколько изделий сделал издатель 1: "))
+for article in range(branch_1_products):
+    products.append(int(input(f"Введите артикул товара {article + 1}: ")))
+
+branch_2_products = int(input(f"Введите сколько изделий сделал издатель 2: "))
+for article in range(branch_2_products):
+    products.append(int(input(f"Введите артикул товара {article + 1}: ")))
+
+print(f"{products}\nВсего: {len(products)}")

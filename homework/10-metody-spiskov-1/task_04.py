@@ -26,3 +26,11 @@
 #   ['Орлов', 'Серова', 'Ким']
 
 # Решение
+
+patients = ["Орлов", "Серова", "Ким", "Попов"]
+
+delete_try = str(input("Введите пациента, отменившего запись: "))
+
+patients.remove(delete_try)
+
+print(patients)

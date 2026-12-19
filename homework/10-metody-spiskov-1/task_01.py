@@ -32,3 +32,12 @@
 #   Товаров: 1
 
 # Решение
+product = []
+
+while True:
+    name = input("Введите название товара или закончите ввод (хватит): ")
+    if name == "хватит":
+        break
+    product.append(name)
+
+print(f"{product}\nТоваров: {len(product)}")

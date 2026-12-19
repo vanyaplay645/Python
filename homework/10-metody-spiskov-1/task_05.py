@@ -22,3 +22,12 @@
 #   Черновик: ['Математика', 'Физика', 'История', 'Химия']
 
 # Решение
+
+main_lessons = ['Математика', 'Физика', 'История']
+
+draft_new = str(input("Введите дополнительный урок: "))
+
+draft = main_lessons.copy()
+draft.append(draft_new)
+
+print(f"Основное: {main_lessons}\nЧерновик: {draft}")

@@ -46,3 +46,20 @@
 #   [70]
 
 # Решение
+
+costs_count = int(input("Введите кол-во цен: "))
+costs = []
+
+for i in range(costs_count):
+    costs.append(int(input(f"Введите цену {i + 1}: ")))
+
+new_cost = (int(input("Введите новую цену: ")))
+
+pos = 0
+
+while pos < len(costs) and costs[pos] < new_cost:
+    pos += 1
+
+costs.insert(pos, new_cost)
+
+print(costs)
