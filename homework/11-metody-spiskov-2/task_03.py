@@ -33,3 +33,10 @@
 #   Троек: 0
 
 # Решение
+marks_count = int(input("Введите кол-во оценок: "))
+marks = []
+
+for mark in range(marks_count):
+    marks.append(int(input(f"Введите оценку {mark + 1}: ")))
+
+print(f"Троек: {marks.count(3)}")

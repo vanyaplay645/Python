@@ -28,3 +28,12 @@
 #   Позиция: 1
 
 # Решение
+products_count = int(input("Введите кол-во продуктов: "))
+products = []
+
+for product in range(products_count):
+    products.append(str(input(f"Введите продукт {product + 1}: ")))
+
+find = products.index(str(input("Введите название искомого продукта: "))) + 1
+
+print(f"Позиция: {find}")

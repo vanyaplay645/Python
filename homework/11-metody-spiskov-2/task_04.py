@@ -32,3 +32,11 @@
 #   []
 
 # Решение
+show_count = int(input("Введите кол-во показаний: "))
+shows = []
+
+for show in range(show_count):
+    shows.append(int(input(f"Введите показание {show + 1}: ")))
+
+shows.sort()
+print(shows)

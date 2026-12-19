@@ -24,3 +24,15 @@
 #   []
 
 # Решение
+
+products = []
+
+while True:
+    name = input("Введите название товара или закончите ввод (конец): ")
+    if name == "конец":
+        break
+    products.append(name)
+
+print(products)
+products.clear()
+print(products)

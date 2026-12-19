@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+
+clients_count = int(input("Введите кол-во клиентов: "))
+tickets = []
+
+for client in range(clients_count):
+    tickets.append(str(input(f"Введите билет {client + 1}: ")))
+
+removed_ticket = tickets.pop(0)
+
+print(f"Вызван: {removed_ticket}\n{tickets}")

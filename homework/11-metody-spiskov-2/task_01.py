@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+
+answers_count = int(input("Введите кол-во ответов: "))
+answers = []
+
+for i in range(answers_count):
+    answers.append(str(input(f"Введите ответ {i + 1}: ")))
+
+removed_answer = answers.pop()
+
+print(f"Убран: {removed_answer}\n{answers}")

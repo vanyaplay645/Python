@@ -30,3 +30,16 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+
+scores_count = int(input("Введите кол-во результатов: "))
+scores = []
+
+for score in range(scores_count):
+    scores.append(int(input(f"Введите очки за результат {score + 1}: ")))
+
+ordered_scores = sorted(scores, reverse=True)
+
+while len(ordered_scores) > 3:
+    ordered_scores.pop()
+
+print(f"Лучшие: {ordered_scores}\nИсходный: {scores}")
