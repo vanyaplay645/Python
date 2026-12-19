@@ -24,3 +24,7 @@
 #   Цвет: WHT
 
 # Решение
+
+article = str(input("Введите артикул: "))
+
+print(f"Вид: {article[slice(0, 2)]}\nНомер: {article[slice(3, 7)]}\nЦвет: {article[slice(8, 12)]}")

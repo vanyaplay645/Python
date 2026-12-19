@@ -29,3 +29,7 @@
 #   С конца:
 
 # Решение
+
+workout = input("Введите ID тренировок: ")
+
+print(f"Через день: {workout[slice(0, len(workout), 2)]}\nС конца: {workout[slice(len(workout) - 1, None, -1)]}")

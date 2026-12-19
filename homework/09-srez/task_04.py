@@ -26,3 +26,7 @@
 #   Призёры: XYZ
 
 # Решение
+
+results = str(input("Введите итоги забега: "))
+
+print(f"Призёры: {results[slice(3)]}")

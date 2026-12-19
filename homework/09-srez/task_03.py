@@ -41,3 +41,9 @@
 #   [8, 6, 4]
 
 # Решение
+
+attributes = slice(int(input(f"Введите аттрибут 1: ")), int(input(f"Введите аттрибут 2: ")), int(input(f"Введите аттрибут 3: ")))
+
+slice_list = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+print(f"start: {attributes.start}\nstop: {attributes.stop}\nstep: {attributes.step}\n{slice_list[slice(attributes.start, attributes.stop, attributes.step)]}")

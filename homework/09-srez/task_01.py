@@ -26,3 +26,7 @@
 #   29.02.2024
 
 # Решение
+
+date = str(input("Введите дату: "))
+
+print(f"{date[slice(6, 8)]}.{date[slice(4, 6)]}.{date[slice(0, 4)]}")

@@ -20,3 +20,7 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+
+ticket = str(input("Введите серию билета: "))
+
+print(f"Поезд {ticket[slice(0, 4)]}, вагон {ticket[slice(5, 7)]}, класс {ticket[slice(4, 5)]}, место {ticket[slice(7, 9)]}")
