@@ -27,3 +27,11 @@
 #   Депо
 
 # Решение
+stops_count = int(input("Введите кол-во остановок: "))
+stops = []
+
+for order in range(stops_count):
+    stops.append(str(input("Введите название остановки: ")))
+
+print(*stops, sep=" - ")
+print(*reversed(stops), sep=" - ")

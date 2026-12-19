@@ -32,3 +32,20 @@
 #   Заказов нет
 
 # Решение
+
+orders_count = int(input("Введите кол-во заказов: "))
+orders_paid = []
+
+for order in range(orders_count):
+    orders_paid.append(str(input("Введите был ли оплачен заказ: ")))
+
+while True:
+    if orders_count == 0:
+        print("Заказов нет")
+        break
+    elif all(order == "да" for order in orders_paid):
+        print("Все оплачены")
+        break
+    elif any(order == "да" for order in orders_paid):
+        print("Есть неоплаченные")
+        break

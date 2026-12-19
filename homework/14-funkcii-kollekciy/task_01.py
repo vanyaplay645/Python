@@ -32,3 +32,12 @@
 #   
 
 # Решение
+
+buyers_count = int(input("Введите кол-во покупателей: "))
+buyers = []
+
+for buyer in range(buyers_count):
+    buyers.append(str(input(f"Введите имя покупателя {buyer + 1}: ")))
+
+for i, buyer in enumerate(buyers, start=1):
+    print(f"{i}. {buyer}")

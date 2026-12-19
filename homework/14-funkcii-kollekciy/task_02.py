@@ -32,3 +32,12 @@
 #   
 
 # Решение
+
+buyers = int(input("Введите кол-во покупателей: "))
+actions = []
+
+for buyer in range(buyers):
+    actions.append(str(input(f"Введите действие покупателя {buyer + 1}: ")))
+
+for action in reversed(actions):
+    print(action)

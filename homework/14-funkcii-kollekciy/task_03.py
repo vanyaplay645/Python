@@ -30,3 +30,16 @@
 #   Сидоров: 2
 
 # Решение
+
+students_count = int(input("Введите кол-во студентов: "))
+students = []
+marks = []
+
+for student in range(students_count):
+    students.append(str(input(f"Введите имя студента {student + 1}: ")))
+
+for student in range(students_count):
+    marks.append(str(input(f"Введите оценку студента {students[student]}: ")))
+
+for student, mark in zip(students, marks):
+    print(f"{student}: {mark}")

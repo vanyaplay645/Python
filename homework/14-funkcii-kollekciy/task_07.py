@@ -35,3 +35,16 @@
 #   Пустых позиций нет
 
 # Решение
+
+positions_count = int(input("Введите кол-во позиций: "))
+positions = []
+free_positions = []
+temp_position = 0
+
+for position in range(positions_count):
+    temp_position = int(input(f"Введите остаток {position + 1} позиции: "))
+    positions.append(temp_position)
+    if temp_position == 0:
+        free_positions.append(position + 1)
+
+print(*free_positions, sep="\n") if free_positions else print("Пустых позиций нет")
