@@ -32,3 +32,7 @@
 #   0
 
 # Решение
+a = int(input("Введите число 'a': "))
+b = int(input("Введите число 'b': "))
+
+print(f"{a and b}\n{a or b}")

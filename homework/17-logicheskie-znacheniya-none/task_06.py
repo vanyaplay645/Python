@@ -33,3 +33,12 @@
 #   Отрицательных нет
 
 # Решение
+
+nums_count = int(input("Введите кол-во чисел: "))
+result = None
+
+for num in range(nums_count):
+    pending_num = int(input(f"Введите {num + 1} число: "))
+    if pending_num < 0 and result == None: result = pending_num
+
+print("Отрицательных нет") if result == None else print(f"Первое отрицательное: {result}")

@@ -30,3 +30,14 @@
 #   Обычная очередь
 
 # Решение
+
+orders_count = int(input("Введите кол-во заказов: "))
+orders = []
+
+for order in range(orders_count):
+    orders.append(str(input(f"Введите пометку заказа {order + 1} (срочно или обычный): ")))
+
+if not orders or orders[0] == "обычный":
+    print("Обычная очередь") 
+elif orders[0] == "срочно":
+    print("Начать со срочного") 
