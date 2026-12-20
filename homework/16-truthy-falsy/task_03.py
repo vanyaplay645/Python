@@ -26,3 +26,7 @@
 #   Комментарий: 0
 
 # Решение
+
+comment = str(input("Введите комментарий: "))
+
+print(f"Комментарий: {comment}") if comment else print("Без комментария")

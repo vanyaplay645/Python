@@ -28,3 +28,11 @@
 #   Заполнено: 0
 
 # Решение
+
+strings_count = int(input("Введите кол-во строк: "))
+filled = 0
+
+for string in range(strings_count):
+    if str(input(f"Введите строку {string + 1}: ")): filled += 1
+
+print(f"Заполнено: {filled}")

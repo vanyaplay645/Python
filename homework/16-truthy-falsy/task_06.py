@@ -33,3 +33,11 @@
 #   Закончилось позиций: 0
 
 # Решение
+
+positions_count = int(input("Введите кол-во позиций на складе: "))
+ended = 0
+
+for position in range(positions_count):
+    if int(input(f"Введите остаток {position + 1} позиции: ")): ended += 1
+
+print(f"Закончилось позиций: {ended}")

@@ -35,3 +35,18 @@
 #   Все ответы пустые
 
 # Решение
+
+quests_count = int(input("Введите кол-во вопросов: "))
+answers = []
+first_answer = ""
+first_answer_number = 0
+
+for i in range(quests_count):
+    answer = str(input(f"Введите ответ {i + 1}: "))
+    answers.append(answer)
+    if answer and not first_answer_number:
+        first_answer = answer
+        first_answer_number = i + 1
+    
+
+print(f"Перый ответ: №{first_answer_number}, {first_answer}") if first_answer_number else print("Все ответы пустые")

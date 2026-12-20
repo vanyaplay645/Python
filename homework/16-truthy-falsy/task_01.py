@@ -29,3 +29,11 @@
 #   Очередь пуста
 
 # Решение
+
+queue = int(input("Введите количество клиентов в очереди: "))
+clients = []
+
+for client in range(queue):
+    clients.append(str(input(f"Введите имя клиента {client + 1}: ")))
+
+print(f"Первым обслужат: {clients[0]}") if clients else print("Очередь пуста")
