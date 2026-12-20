@@ -30,3 +30,11 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+
+seats_count = int(input("Введите кол-во мест в багаже: "))
+seats_weight = []
+
+for price in range(seats_count):
+    seats_weight.append(float(input(f"Введите вес места {price + 1}, кг: ")))
+
+print(f"Общий вес: {sum(seats_weight):.2f} кг")

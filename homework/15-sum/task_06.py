@@ -47,3 +47,11 @@
 #   Доставок нет
 
 # Решение
+
+deliveries = int(input("Введите кол-во доставок: "))
+delays = []
+
+for price in range(deliveries):
+    delays.append(True if int(input(f"Введите задержку {price + 1} доставки: ")) != 0 else False)
+
+print(f"Просрочено: {(sum(delays) / deliveries * 100):.2f}%") if deliveries != 0 else print("Доставок нет")

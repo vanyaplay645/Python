@@ -31,3 +31,11 @@
 #   Чеков нет
 
 # Решение
+
+purcases = int(input("Введите кол-во позиций: "))
+check = []
+
+for price in range(purcases):
+    check.append(int(input(f"Введите цену позиции {price + 1}: ")))
+
+print(f"Средний чек: {(sum(check)/purcases):.2f}") if purcases != 0 else print("Чеков нет")

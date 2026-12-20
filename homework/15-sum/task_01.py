@@ -30,3 +30,11 @@
 #   Итого: 0
 
 # Решение
+
+purcases = int(input("Введите кол-во покупок: "))
+prices = []
+
+for price in range(purcases):
+    prices.append(int(input(f"Введите цену продукта {price + 1}: ")))
+
+print(f"Итого: {sum(prices)}")

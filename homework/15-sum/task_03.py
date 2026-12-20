@@ -33,3 +33,12 @@
 #   Баланс: 250
 
 # Решение
+
+remainder = int(input("Введите остаток на карте: "))
+operations_count = int(input("Введите кол-во операция: "))
+operations = []
+
+for operation in range(operations_count):
+    operations.append(int(input(f"Введите значение операции {operation + 1}: ")))
+
+print(f"Баланс: {sum(operations) + remainder}")

@@ -35,3 +35,15 @@
 #   Дней теплее среднего: 0
 
 # Решение
+
+days_count = int(input("Введите кол-во дней: "))
+days_temp = []
+days_more_average = 0
+
+for day in range(days_count):
+    days_temp.append(int(input(f"Введите температуру {day + 1} дня: ")))
+
+for day in range(days_count):
+    days_more_average += 1 if days_temp[day] > (sum(days_temp) / days_count) else 0
+    
+print(f"Дней теплее среднего: {days_more_average}")

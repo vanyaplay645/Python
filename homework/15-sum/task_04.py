@@ -34,3 +34,13 @@
 #   Пятёрок: 0
 
 # Решение
+
+marks_count = int(input("Введите кол-во оценок: "))
+marks = []
+fives = []
+
+for mark in range(marks_count):
+    marks.append(int(input(f"Введите оценку {mark + 1}: ")))
+    fives.append(1) if marks[mark] == 5 else None
+
+print(f"Пятёрок: {sum(fives)}")
